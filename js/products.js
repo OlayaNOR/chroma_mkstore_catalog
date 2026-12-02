@@ -21,8 +21,7 @@ window.CHROMA_PRODUCTS = [
     nombre: "VIBRANT BLUSH DUO ENCHANTE",
     categoria: "Rostro",
     tipo: "labial",
-    precio: 34200,
-    precioAntes: 38000,
+    precio: 38000,
     etiqueta: "Nuevo",
     descripcion: "Su formula cremosa se desliza fácilmente sobre la piel, proporcionando un acabado suave y húmedo que realza tu belleza natural.",
     tonos: [
@@ -73,8 +72,7 @@ window.CHROMA_PRODUCTS = [
     nombre: "Iluminador Light Set",
     categoria: "Rostro",
     tipo: "labial",
-    precio: 39600,
-    precioAntes: 44000,
+    precio: 44000,
     etiqueta: "Nuevo",
     descripcion: "El Light Set, es un iluminador compacto que le dará a tu maquillaje un toque de luminosidad inigualable.",
     muestras: "assets/img/productos/iluminador-light-set-tonos-piel-mvlk1n8s.jpg",
@@ -193,14 +191,13 @@ window.CHROMA_PRODUCTS = [
     nombre: "rhode  Pocket Blush Buildable Hydrating Cream Blush",
     categoria: "Rostro",
     tipo: "labial",
-    precio: 96000,
-    precioAntes: 120000,
+    precio: 120000,
     etiqueta: "Nuevo",
     descripcion: "El Rhode Pocket Blush es un rubor en crema multifuncional en formato stick creado por Hailey Bieber, diseñado para dar a las mejillas y a los labios un toque de color satinado, difuminado y natural",
     imagen: "assets/img/productos/producto-mvk3onze.jpg",
     muestras: "assets/img/productos/rhode-pocket-blush-buildable-hydrating-cream-blush-tonos-piel-mvk3ptaw.jpg",
     tonos: [
-      { nombre: "Sprinkle", hex: "#c85252", stock: 1, imagen: "assets/img/productos/rhode-pocket-blush-buildable-hydrating-cream-blush-sprinkle-mvk4eg3x.jpg" }
+      { nombre: "Sprinkle", hex: "#c85252", stock: 0, imagen: "assets/img/productos/rhode-pocket-blush-buildable-hydrating-cream-blush-sprinkle-mvk4eg3x.jpg" }
     ]
   },
   {
@@ -319,14 +316,13 @@ window.CHROMA_PRODUCTS = [
     nombre: "got2b Glued  Schwarzkopf",
     categoria: "Cejas",
     tipo: "labial",
-    precio: 28800,
-    precioAntes: 36000,
+    precio: 36000,
     etiqueta: "Nuevo",
     descripcion: "got2b Glued de Schwarzkopf es un producto 2 en 1 diseñado para fijar tanto las cejas como los bordes del cabello (baby hairs), logrando un efecto tipo laminado de larga duración.",
     imagen: "assets/img/productos/producto-mvk2k1hb.jpg",
     muestras: "assets/img/productos/got2b-glued-schwarzkopf-tonos-piel-mvk2mquf.jpg",
     tonos: [
-      { nombre: "Amarillo", hex: "#ffd500", stock: 1 }
+      { nombre: "Amarillo", hex: "#ffd500", stock: 0 }
     ]
   },
   {
